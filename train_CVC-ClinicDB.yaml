@@ -1,0 +1,111 @@
+# CVC-ClinicDB/CVC-ColonDB(256p)/ddti/dsb18/HRF(256p)
+
+experiments:
+  - model: LARK_Net
+    batch_size: 12
+    base_lr: 0.0015
+    epochs: 200
+    optimizer:
+        type: AdamW
+        weight_decay: 0.0003
+    base_dir: ./data/CVC-ClinicDB
+
+  - model: Rolling_Unet_S
+    batch_size: 12
+    base_lr: 0.0015
+    epochs: 200
+    optimizer:
+        type: AdamW
+        weight_decay: 0.0003
+    base_dir: ./data/CVC-ClinicDB
+
+  - model: CMUNeXt
+    batch_size: 12
+    base_lr: 0.0015
+    epochs: 200
+    optimizer:
+        type: AdamW
+        weight_decay: 0.0003
+    base_dir: ./data/CVC-ClinicDB
+
+  - model: MaxViT_deformableLKAFormer
+    batch_size: 8
+    base_lr: 0.0015
+    epochs: 200
+    optimizer:
+        type: AdamW
+        weight_decay: 0.0003
+    base_dir: ./data/CVC-ClinicDB
+
+  - model: CPF_Net
+    batch_size: 12
+    base_lr: 0.0015
+    epochs: 200
+    optimizer:
+        type: AdamW
+        weight_decay: 0.0003
+    base_dir: ./data/CVC-ClinicDB
+
+  - model: TransUNet
+    batch_size: 12
+    base_lr: 0.0015
+    epochs: 200
+    optimizer:
+        type: AdamW
+        weight_decay: 0.0003
+    base_dir: ./data/CVC-ClinicDB
+
+  - model: UNetPlusPlus
+    batch_size: 12
+    base_lr: 0.0015
+    epochs: 200
+    optimizer:
+        type: AdamW
+        weight_decay: 0.0003
+    base_dir: ./data/CVC-ClinicDB
+
+  - model: PRANet
+    batch_size: 12
+    base_lr: 0.0015
+    epochs: 200
+    optimizer:
+        type: AdamW
+        weight_decay: 0.0003
+    base_dir: ./data/CVC-ClinicDB
+
+  - model: AttU_Net
+    batch_size: 8
+    base_lr: 0.0015
+    epochs: 200
+    optimizer:
+        type: AdamW
+        weight_decay: 0.0003
+    base_dir: ./data/CVC-ClinicDB
+
+  - model: UNet
+    batch_size: 12
+    base_lr: 0.0015
+    epochs: 200
+    optimizer:
+        type: AdamW
+        weight_decay: 0.0003
+    base_dir: ./data/CVC-ClinicDB
+
+  - model: EMCADNet
+    batch_size: 12
+    base_lr: 0.0015
+    epochs: 200
+    optimizer:
+        type: AdamW
+        weight_decay: 0.0003
+    base_dir: ./data/CVC-ClinicDB
+
+
+  - model: MALUNet
+    batch_size: 12
+    base_lr: 0.0015
+    epochs: 200
+    optimizer:
+        type: AdamW
+        weight_decay: 0.0003
+    base_dir: ./data/CVC-ClinicDB

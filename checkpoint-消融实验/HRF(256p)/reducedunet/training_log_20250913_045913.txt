@@ -1,0 +1,254 @@
+==================================================
+开始训练: 模型=ReducedUNet, 数据集=HRF(256p)
+权重文件将保存到: checkpoint/HRF(256p)/reducedunet/best_model.pth
+训练日志保存到: checkpoint/HRF(256p)/reducedunet/training_log_20250913_045913.txt
+==================================================
+train file dir:HRF(256p)_train.txt val file dir:HRF(256p)_val.txt
+4 iterations per epoch
+训练配置:
+  - 模型: ReducedUNet
+  - 学习率: 0.0015
+  - 批次大小: 8
+  - 总训练轮数: 200
+  - 优化器: AdamW
+  - 损失函数: BCEDiceLoss
+
+
+🚀 开始训练 - 总共 200 个epoch，每个epoch 4 个batch
+epoch [0/200] (0m 1s)  train_loss : 1.0706, train_iou: 0.2143 - val_loss 1.1009 - val_iou 0.1763 - val_SE 1.0000 - val_PC 0.1763 - val_F1 0.2997 - val_ACC 0.1763
+=> saved best model at epoch 0 with val_iou: 0.1763
+epoch [1/200] (0m 1s)  train_loss : 0.9825, train_iou: 0.2805 - val_loss 1.0929 - val_iou 0.1763 - val_SE 1.0000 - val_PC 0.1763 - val_F1 0.2997 - val_ACC 0.1763
+epoch [2/200] (0m 0s)  train_loss : 0.9284, train_iou: 0.3247 - val_loss 1.0815 - val_iou 0.0040 - val_SE 0.0043 - val_PC 0.0490 - val_F1 0.0080 - val_ACC 0.8096
+epoch [3/200] (0m 0s)  train_loss : 0.8961, train_iou: 0.3641 - val_loss 1.0755 - val_iou 0.0019 - val_SE 0.0020 - val_PC 0.0302 - val_F1 0.0038 - val_ACC 0.8127
+epoch [4/200] (0m 0s)  train_loss : 0.8662, train_iou: 0.3968 - val_loss 1.0758 - val_iou 0.0000 - val_SE 0.0000 - val_PC 0.0000 - val_F1 0.0000 - val_ACC 0.8237
+epoch [5/200] (0m 1s)  train_loss : 0.8454, train_iou: 0.4100 - val_loss 1.0475 - val_iou 0.0000 - val_SE 0.0000 - val_PC 0.0000 - val_F1 0.0000 - val_ACC 0.8237
+epoch [6/200] (0m 0s)  train_loss : 0.8181, train_iou: 0.4358 - val_loss 1.0349 - val_iou 0.0000 - val_SE 0.0000 - val_PC 0.0000 - val_F1 0.0000 - val_ACC 0.8237
+epoch [7/200] (0m 0s)  train_loss : 0.7951, train_iou: 0.4558 - val_loss 1.0286 - val_iou 0.0000 - val_SE 0.0000 - val_PC 0.0000 - val_F1 0.0000 - val_ACC 0.8237
+epoch [8/200] (0m 1s)  train_loss : 0.7749, train_iou: 0.4652 - val_loss 1.0253 - val_iou 0.0000 - val_SE 0.0000 - val_PC 0.0000 - val_F1 0.0000 - val_ACC 0.8237
+epoch [9/200] (0m 1s)  train_loss : 0.7561, train_iou: 0.4744 - val_loss 1.0212 - val_iou 0.0000 - val_SE 0.0000 - val_PC 0.5714 - val_F1 0.0001 - val_ACC 0.8237
+epoch [10/200] (0m 0s)  train_loss : 0.7399, train_iou: 0.4801 - val_loss 1.0202 - val_iou 0.0003 - val_SE 0.0003 - val_PC 0.9821 - val_F1 0.0005 - val_ACC 0.8237
+epoch [11/200] (0m 0s)  train_loss : 0.7202, train_iou: 0.4872 - val_loss 1.0137 - val_iou 0.0058 - val_SE 0.0058 - val_PC 0.8985 - val_F1 0.0116 - val_ACC 0.8246
+epoch [12/200] (0m 1s)  train_loss : 0.7011, train_iou: 0.4951 - val_loss 1.0112 - val_iou 0.0067 - val_SE 0.0067 - val_PC 0.8492 - val_F1 0.0133 - val_ACC 0.8246
+epoch [13/200] (0m 1s)  train_loss : 0.6829, train_iou: 0.5050 - val_loss 0.9871 - val_iou 0.0130 - val_SE 0.0131 - val_PC 0.6747 - val_F1 0.0256 - val_ACC 0.8248
+epoch [14/200] (0m 1s)  train_loss : 0.6666, train_iou: 0.5106 - val_loss 0.9369 - val_iou 0.0663 - val_SE 0.0690 - val_PC 0.6323 - val_F1 0.1243 - val_ACC 0.8287
+epoch [15/200] (0m 0s)  train_loss : 0.6491, train_iou: 0.5169 - val_loss 0.9179 - val_iou 0.1420 - val_SE 0.1454 - val_PC 0.8603 - val_F1 0.2486 - val_ACC 0.8451
+epoch [16/200] (0m 0s)  train_loss : 0.6355, train_iou: 0.5228 - val_loss 0.9359 - val_iou 0.1242 - val_SE 0.1281 - val_PC 0.8059 - val_F1 0.2209 - val_ACC 0.8408
+epoch [17/200] (0m 0s)  train_loss : 0.6196, train_iou: 0.5281 - val_loss 0.9350 - val_iou 0.1315 - val_SE 0.1391 - val_PC 0.7097 - val_F1 0.2325 - val_ACC 0.8381
+epoch [18/200] (0m 0s)  train_loss : 0.6056, train_iou: 0.5340 - val_loss 0.8534 - val_iou 0.2279 - val_SE 0.2554 - val_PC 0.6812 - val_F1 0.3712 - val_ACC 0.8476
+=> saved best model at epoch 18 with val_iou: 0.2279
+epoch [19/200] (0m 1s)  train_loss : 0.5909, train_iou: 0.5391 - val_loss 0.7590 - val_iou 0.3434 - val_SE 0.4046 - val_PC 0.6959 - val_F1 0.5113 - val_ACC 0.8637
+=> saved best model at epoch 19 with val_iou: 0.3434
+epoch [20/200] (0m 1s)  train_loss : 0.5820, train_iou: 0.5406 - val_loss 0.7248 - val_iou 0.3746 - val_SE 0.4593 - val_PC 0.6712 - val_F1 0.5450 - val_ACC 0.8649
+=> saved best model at epoch 20 with val_iou: 0.3746
+epoch [21/200] (0m 1s)  train_loss : 0.5677, train_iou: 0.5480 - val_loss 0.6521 - val_iou 0.4567 - val_SE 0.5619 - val_PC 0.7103 - val_F1 0.6271 - val_ACC 0.8823
+=> saved best model at epoch 21 with val_iou: 0.4567
+epoch [22/200] (0m 1s)  train_loss : 0.5580, train_iou: 0.5500 - val_loss 0.6023 - val_iou 0.4932 - val_SE 0.6037 - val_PC 0.7303 - val_F1 0.6606 - val_ACC 0.8907
+=> saved best model at epoch 22 with val_iou: 0.4932
+epoch [23/200] (0m 1s)  train_loss : 0.5463, train_iou: 0.5549 - val_loss 0.5796 - val_iou 0.5176 - val_SE 0.6493 - val_PC 0.7192 - val_F1 0.6821 - val_ACC 0.8934
+=> saved best model at epoch 23 with val_iou: 0.5176
+epoch [24/200] (0m 1s)  train_loss : 0.5350, train_iou: 0.5606 - val_loss 0.5550 - val_iou 0.5332 - val_SE 0.6506 - val_PC 0.7479 - val_F1 0.6956 - val_ACC 0.8997
+=> saved best model at epoch 24 with val_iou: 0.5332
+epoch [25/200] (0m 1s)  train_loss : 0.5250, train_iou: 0.5639 - val_loss 0.5427 - val_iou 0.5323 - val_SE 0.6556 - val_PC 0.7402 - val_F1 0.6948 - val_ACC 0.8986
+epoch [26/200] (0m 1s)  train_loss : 0.5177, train_iou: 0.5659 - val_loss 0.5213 - val_iou 0.5569 - val_SE 0.7039 - val_PC 0.7281 - val_F1 0.7153 - val_ACC 0.9013
+=> saved best model at epoch 26 with val_iou: 0.5569
+epoch [27/200] (0m 1s)  train_loss : 0.5096, train_iou: 0.5679 - val_loss 0.5155 - val_iou 0.5687 - val_SE 0.7083 - val_PC 0.7433 - val_F1 0.7250 - val_ACC 0.9054
+=> saved best model at epoch 27 with val_iou: 0.5687
+epoch [28/200] (0m 1s)  train_loss : 0.4999, train_iou: 0.5734 - val_loss 0.4968 - val_iou 0.5795 - val_SE 0.7307 - val_PC 0.7373 - val_F1 0.7337 - val_ACC 0.9066
+=> saved best model at epoch 28 with val_iou: 0.5795
+epoch [29/200] (0m 1s)  train_loss : 0.4934, train_iou: 0.5750 - val_loss 0.4871 - val_iou 0.5833 - val_SE 0.7435 - val_PC 0.7310 - val_F1 0.7368 - val_ACC 0.9065
+=> saved best model at epoch 29 with val_iou: 0.5833
+epoch [30/200] (0m 1s)  train_loss : 0.4867, train_iou: 0.5777 - val_loss 0.4878 - val_iou 0.5768 - val_SE 0.7451 - val_PC 0.7194 - val_F1 0.7316 - val_ACC 0.9037
+epoch [31/200] (0m 1s)  train_loss : 0.4857, train_iou: 0.5751 - val_loss 0.4919 - val_iou 0.5713 - val_SE 0.7533 - val_PC 0.7035 - val_F1 0.7272 - val_ACC 0.9005
+epoch [32/200] (0m 1s)  train_loss : 0.4761, train_iou: 0.5810 - val_loss 0.4746 - val_iou 0.5763 - val_SE 0.7451 - val_PC 0.7185 - val_F1 0.7312 - val_ACC 0.9035
+epoch [33/200] (0m 1s)  train_loss : 0.4681, train_iou: 0.5852 - val_loss 0.4576 - val_iou 0.5931 - val_SE 0.7559 - val_PC 0.7342 - val_F1 0.7446 - val_ACC 0.9087
+=> saved best model at epoch 33 with val_iou: 0.5931
+epoch [34/200] (0m 1s)  train_loss : 0.4648, train_iou: 0.5857 - val_loss 0.4633 - val_iou 0.5778 - val_SE 0.7174 - val_PC 0.7489 - val_F1 0.7324 - val_ACC 0.9077
+epoch [35/200] (0m 1s)  train_loss : 0.4648, train_iou: 0.5840 - val_loss 0.4710 - val_iou 0.5692 - val_SE 0.7309 - val_PC 0.7212 - val_F1 0.7255 - val_ACC 0.9026
+epoch [36/200] (0m 1s)  train_loss : 0.4608, train_iou: 0.5849 - val_loss 0.4609 - val_iou 0.5832 - val_SE 0.7561 - val_PC 0.7187 - val_F1 0.7367 - val_ACC 0.9048
+epoch [37/200] (0m 1s)  train_loss : 0.4581, train_iou: 0.5848 - val_loss 0.4415 - val_iou 0.5954 - val_SE 0.7645 - val_PC 0.7297 - val_F1 0.7464 - val_ACC 0.9085
+=> saved best model at epoch 37 with val_iou: 0.5954
+epoch [38/200] (0m 1s)  train_loss : 0.4479, train_iou: 0.5932 - val_loss 0.4323 - val_iou 0.6023 - val_SE 0.7704 - val_PC 0.7346 - val_F1 0.7518 - val_ACC 0.9104
+=> saved best model at epoch 38 with val_iou: 0.6023
+epoch [39/200] (0m 1s)  train_loss : 0.4493, train_iou: 0.5904 - val_loss 0.4386 - val_iou 0.5925 - val_SE 0.7244 - val_PC 0.7656 - val_F1 0.7441 - val_ACC 0.9123
+epoch [40/200] (0m 0s)  train_loss : 0.4469, train_iou: 0.5918 - val_loss 0.4338 - val_iou 0.6011 - val_SE 0.7487 - val_PC 0.7536 - val_F1 0.7508 - val_ACC 0.9125
+epoch [41/200] (0m 1s)  train_loss : 0.4480, train_iou: 0.5892 - val_loss 0.4380 - val_iou 0.5912 - val_SE 0.7249 - val_PC 0.7628 - val_F1 0.7430 - val_ACC 0.9117
+epoch [42/200] (0m 1s)  train_loss : 0.4431, train_iou: 0.5922 - val_loss 0.4435 - val_iou 0.5837 - val_SE 0.6955 - val_PC 0.7845 - val_F1 0.7371 - val_ACC 0.9126
+epoch [43/200] (0m 1s)  train_loss : 0.4382, train_iou: 0.5955 - val_loss 0.4345 - val_iou 0.6079 - val_SE 0.7666 - val_PC 0.7464 - val_F1 0.7561 - val_ACC 0.9129
+=> saved best model at epoch 43 with val_iou: 0.6079
+epoch [44/200] (0m 1s)  train_loss : 0.4385, train_iou: 0.5937 - val_loss 0.4298 - val_iou 0.5967 - val_SE 0.7369 - val_PC 0.7586 - val_F1 0.7474 - val_ACC 0.9123
+epoch [45/200] (0m 1s)  train_loss : 0.4362, train_iou: 0.5960 - val_loss 0.4623 - val_iou 0.5703 - val_SE 0.7632 - val_PC 0.6934 - val_F1 0.7263 - val_ACC 0.8987
+epoch [46/200] (0m 1s)  train_loss : 0.4372, train_iou: 0.5934 - val_loss 0.4398 - val_iou 0.5879 - val_SE 0.7640 - val_PC 0.7191 - val_F1 0.7405 - val_ACC 0.9057
+epoch [47/200] (0m 1s)  train_loss : 0.4324, train_iou: 0.5978 - val_loss 0.4288 - val_iou 0.6000 - val_SE 0.7391 - val_PC 0.7619 - val_F1 0.7500 - val_ACC 0.9132
+epoch [48/200] (0m 1s)  train_loss : 0.4318, train_iou: 0.5975 - val_loss 0.4211 - val_iou 0.6048 - val_SE 0.7690 - val_PC 0.7396 - val_F1 0.7537 - val_ACC 0.9115
+epoch [49/200] (0m 1s)  train_loss : 0.4307, train_iou: 0.5975 - val_loss 0.4227 - val_iou 0.6027 - val_SE 0.7755 - val_PC 0.7309 - val_F1 0.7521 - val_ACC 0.9100
+epoch [50/200] (0m 0s)  train_loss : 0.4277, train_iou: 0.5995 - val_loss 0.4099 - val_iou 0.6109 - val_SE 0.7533 - val_PC 0.7641 - val_F1 0.7584 - val_ACC 0.9155
+=> saved best model at epoch 50 with val_iou: 0.6109
+epoch [51/200] (0m 1s)  train_loss : 0.4269, train_iou: 0.5995 - val_loss 0.4208 - val_iou 0.6020 - val_SE 0.7529 - val_PC 0.7507 - val_F1 0.7516 - val_ACC 0.9123
+epoch [52/200] (0m 1s)  train_loss : 0.4246, train_iou: 0.6009 - val_loss 0.4113 - val_iou 0.6136 - val_SE 0.7581 - val_PC 0.7636 - val_F1 0.7605 - val_ACC 0.9159
+=> saved best model at epoch 52 with val_iou: 0.6136
+epoch [53/200] (0m 1s)  train_loss : 0.4176, train_iou: 0.6068 - val_loss 0.4059 - val_iou 0.6159 - val_SE 0.7682 - val_PC 0.7571 - val_F1 0.7623 - val_ACC 0.9156
+=> saved best model at epoch 53 with val_iou: 0.6159
+epoch [54/200] (0m 1s)  train_loss : 0.4181, train_iou: 0.6063 - val_loss 0.4237 - val_iou 0.6028 - val_SE 0.7532 - val_PC 0.7518 - val_F1 0.7522 - val_ACC 0.9126
+epoch [55/200] (0m 1s)  train_loss : 0.4201, train_iou: 0.6033 - val_loss 0.4243 - val_iou 0.5960 - val_SE 0.7305 - val_PC 0.7646 - val_F1 0.7469 - val_ACC 0.9128
+epoch [56/200] (0m 0s)  train_loss : 0.4211, train_iou: 0.6029 - val_loss 0.4255 - val_iou 0.5954 - val_SE 0.7352 - val_PC 0.7585 - val_F1 0.7464 - val_ACC 0.9120
+epoch [57/200] (0m 1s)  train_loss : 0.4151, train_iou: 0.6073 - val_loss 0.4035 - val_iou 0.6119 - val_SE 0.7555 - val_PC 0.7637 - val_F1 0.7592 - val_ACC 0.9156
+epoch [58/200] (0m 0s)  train_loss : 0.4167, train_iou: 0.6069 - val_loss 0.4041 - val_iou 0.6155 - val_SE 0.7773 - val_PC 0.7479 - val_F1 0.7619 - val_ACC 0.9145
+epoch [59/200] (0m 0s)  train_loss : 0.4081, train_iou: 0.6133 - val_loss 0.4000 - val_iou 0.6162 - val_SE 0.7478 - val_PC 0.7787 - val_F1 0.7626 - val_ACC 0.9180
+=> saved best model at epoch 59 with val_iou: 0.6162
+epoch [60/200] (0m 1s)  train_loss : 0.4156, train_iou: 0.6061 - val_loss 0.4090 - val_iou 0.6081 - val_SE 0.7594 - val_PC 0.7536 - val_F1 0.7562 - val_ACC 0.9138
+epoch [61/200] (0m 1s)  train_loss : 0.4159, train_iou: 0.6054 - val_loss 0.4116 - val_iou 0.6032 - val_SE 0.7553 - val_PC 0.7503 - val_F1 0.7525 - val_ACC 0.9125
+epoch [62/200] (0m 0s)  train_loss : 0.4159, train_iou: 0.6060 - val_loss 0.4189 - val_iou 0.6000 - val_SE 0.7870 - val_PC 0.7169 - val_F1 0.7499 - val_ACC 0.9076
+epoch [63/200] (0m 0s)  train_loss : 0.4110, train_iou: 0.6101 - val_loss 0.4156 - val_iou 0.6074 - val_SE 0.7942 - val_PC 0.7213 - val_F1 0.7557 - val_ACC 0.9096
+epoch [64/200] (0m 0s)  train_loss : 0.4125, train_iou: 0.6086 - val_loss 0.4203 - val_iou 0.6013 - val_SE 0.7658 - val_PC 0.7374 - val_F1 0.7510 - val_ACC 0.9106
+epoch [65/200] (0m 1s)  train_loss : 0.4101, train_iou: 0.6100 - val_loss 0.4034 - val_iou 0.6157 - val_SE 0.7687 - val_PC 0.7564 - val_F1 0.7621 - val_ACC 0.9155
+epoch [66/200] (0m 0s)  train_loss : 0.4094, train_iou: 0.6108 - val_loss 0.3903 - val_iou 0.6236 - val_SE 0.7675 - val_PC 0.7695 - val_F1 0.7682 - val_ACC 0.9184
+=> saved best model at epoch 66 with val_iou: 0.6236
+epoch [67/200] (0m 1s)  train_loss : 0.4100, train_iou: 0.6095 - val_loss 0.4191 - val_iou 0.5949 - val_SE 0.7447 - val_PC 0.7478 - val_F1 0.7460 - val_ACC 0.9107
+epoch [68/200] (0m 0s)  train_loss : 0.4087, train_iou: 0.6122 - val_loss 0.4311 - val_iou 0.5840 - val_SE 0.7231 - val_PC 0.7530 - val_F1 0.7374 - val_ACC 0.9093
+epoch [69/200] (0m 1s)  train_loss : 0.4101, train_iou: 0.6095 - val_loss 0.3994 - val_iou 0.6123 - val_SE 0.7567 - val_PC 0.7632 - val_F1 0.7595 - val_ACC 0.9156
+epoch [70/200] (0m 0s)  train_loss : 0.4089, train_iou: 0.6103 - val_loss 0.4041 - val_iou 0.6096 - val_SE 0.7500 - val_PC 0.7658 - val_F1 0.7574 - val_ACC 0.9154
+epoch [71/200] (0m 0s)  train_loss : 0.4069, train_iou: 0.6114 - val_loss 0.4192 - val_iou 0.5994 - val_SE 0.7524 - val_PC 0.7474 - val_F1 0.7495 - val_ACC 0.9114
+epoch [72/200] (0m 0s)  train_loss : 0.4082, train_iou: 0.6110 - val_loss 0.4020 - val_iou 0.6124 - val_SE 0.7468 - val_PC 0.7733 - val_F1 0.7596 - val_ACC 0.9167
+epoch [73/200] (0m 0s)  train_loss : 0.4030, train_iou: 0.6144 - val_loss 0.3875 - val_iou 0.6248 - val_SE 0.7599 - val_PC 0.7789 - val_F1 0.7691 - val_ACC 0.9196
+=> saved best model at epoch 73 with val_iou: 0.6248
+epoch [74/200] (0m 1s)  train_loss : 0.4040, train_iou: 0.6140 - val_loss 0.3918 - val_iou 0.6189 - val_SE 0.7506 - val_PC 0.7798 - val_F1 0.7646 - val_ACC 0.9186
+epoch [75/200] (0m 1s)  train_loss : 0.4035, train_iou: 0.6146 - val_loss 0.3977 - val_iou 0.6145 - val_SE 0.7666 - val_PC 0.7567 - val_F1 0.7612 - val_ACC 0.9153
+epoch [76/200] (0m 0s)  train_loss : 0.4082, train_iou: 0.6104 - val_loss 0.3948 - val_iou 0.6175 - val_SE 0.7759 - val_PC 0.7521 - val_F1 0.7635 - val_ACC 0.9153
+epoch [77/200] (0m 0s)  train_loss : 0.4043, train_iou: 0.6135 - val_loss 0.3882 - val_iou 0.6233 - val_SE 0.7824 - val_PC 0.7545 - val_F1 0.7679 - val_ACC 0.9167
+epoch [78/200] (0m 0s)  train_loss : 0.4076, train_iou: 0.6111 - val_loss 0.4189 - val_iou 0.5980 - val_SE 0.7675 - val_PC 0.7308 - val_F1 0.7484 - val_ACC 0.9091
+epoch [79/200] (0m 1s)  train_loss : 0.4047, train_iou: 0.6140 - val_loss 0.3928 - val_iou 0.6210 - val_SE 0.7839 - val_PC 0.7499 - val_F1 0.7662 - val_ACC 0.9158
+epoch [80/200] (0m 0s)  train_loss : 0.4111, train_iou: 0.6068 - val_loss 0.4031 - val_iou 0.6126 - val_SE 0.7774 - val_PC 0.7434 - val_F1 0.7597 - val_ACC 0.9134
+epoch [81/200] (0m 0s)  train_loss : 0.4011, train_iou: 0.6164 - val_loss 0.4055 - val_iou 0.6054 - val_SE 0.7359 - val_PC 0.7742 - val_F1 0.7542 - val_ACC 0.9155
+epoch [82/200] (0m 1s)  train_loss : 0.3973, train_iou: 0.6198 - val_loss 0.3955 - val_iou 0.6176 - val_SE 0.7683 - val_PC 0.7595 - val_F1 0.7636 - val_ACC 0.9162
+epoch [83/200] (0m 1s)  train_loss : 0.3972, train_iou: 0.6189 - val_loss 0.3935 - val_iou 0.6210 - val_SE 0.8029 - val_PC 0.7332 - val_F1 0.7661 - val_ACC 0.9137
+epoch [84/200] (0m 0s)  train_loss : 0.4026, train_iou: 0.6147 - val_loss 0.4092 - val_iou 0.6058 - val_SE 0.7807 - val_PC 0.7305 - val_F1 0.7545 - val_ACC 0.9105
+epoch [85/200] (0m 0s)  train_loss : 0.4035, train_iou: 0.6143 - val_loss 0.4033 - val_iou 0.6094 - val_SE 0.7731 - val_PC 0.7427 - val_F1 0.7573 - val_ACC 0.9127
+epoch [86/200] (0m 1s)  train_loss : 0.4001, train_iou: 0.6164 - val_loss 0.3946 - val_iou 0.6163 - val_SE 0.7834 - val_PC 0.7433 - val_F1 0.7625 - val_ACC 0.9141
+epoch [87/200] (0m 0s)  train_loss : 0.4010, train_iou: 0.6155 - val_loss 0.4038 - val_iou 0.6099 - val_SE 0.7736 - val_PC 0.7430 - val_F1 0.7577 - val_ACC 0.9129
+epoch [88/200] (0m 0s)  train_loss : 0.3988, train_iou: 0.6174 - val_loss 0.4050 - val_iou 0.6066 - val_SE 0.7572 - val_PC 0.7537 - val_F1 0.7551 - val_ACC 0.9135
+epoch [89/200] (0m 1s)  train_loss : 0.3931, train_iou: 0.6224 - val_loss 0.3871 - val_iou 0.6230 - val_SE 0.7623 - val_PC 0.7738 - val_F1 0.7677 - val_ACC 0.9188
+epoch [90/200] (0m 1s)  train_loss : 0.3996, train_iou: 0.6163 - val_loss 0.3881 - val_iou 0.6207 - val_SE 0.7553 - val_PC 0.7774 - val_F1 0.7659 - val_ACC 0.9187
+epoch [91/200] (0m 1s)  train_loss : 0.3967, train_iou: 0.6201 - val_loss 0.3949 - val_iou 0.6135 - val_SE 0.7516 - val_PC 0.7700 - val_F1 0.7605 - val_ACC 0.9166
+epoch [92/200] (0m 1s)  train_loss : 0.3944, train_iou: 0.6213 - val_loss 0.3819 - val_iou 0.6269 - val_SE 0.7713 - val_PC 0.7706 - val_F1 0.7707 - val_ACC 0.9192
+=> saved best model at epoch 92 with val_iou: 0.6269
+epoch [93/200] (0m 1s)  train_loss : 0.3901, train_iou: 0.6251 - val_loss 0.3822 - val_iou 0.6279 - val_SE 0.7964 - val_PC 0.7485 - val_F1 0.7714 - val_ACC 0.9169
+=> saved best model at epoch 93 with val_iou: 0.6279
+epoch [94/200] (0m 1s)  train_loss : 0.3920, train_iou: 0.6232 - val_loss 0.3822 - val_iou 0.6264 - val_SE 0.7728 - val_PC 0.7683 - val_F1 0.7702 - val_ACC 0.9188
+epoch [95/200] (0m 1s)  train_loss : 0.3910, train_iou: 0.6241 - val_loss 0.3844 - val_iou 0.6239 - val_SE 0.7673 - val_PC 0.7700 - val_F1 0.7683 - val_ACC 0.9185
+epoch [96/200] (0m 1s)  train_loss : 0.3925, train_iou: 0.6230 - val_loss 0.3830 - val_iou 0.6246 - val_SE 0.7695 - val_PC 0.7688 - val_F1 0.7689 - val_ACC 0.9185
+epoch [97/200] (0m 1s)  train_loss : 0.3895, train_iou: 0.6254 - val_loss 0.3792 - val_iou 0.6287 - val_SE 0.7824 - val_PC 0.7625 - val_F1 0.7720 - val_ACC 0.9186
+=> saved best model at epoch 97 with val_iou: 0.6287
+epoch [98/200] (0m 1s)  train_loss : 0.3924, train_iou: 0.6225 - val_loss 0.3825 - val_iou 0.6258 - val_SE 0.7728 - val_PC 0.7675 - val_F1 0.7698 - val_ACC 0.9186
+epoch [99/200] (0m 0s)  train_loss : 0.3877, train_iou: 0.6262 - val_loss 0.3857 - val_iou 0.6249 - val_SE 0.7819 - val_PC 0.7574 - val_F1 0.7691 - val_ACC 0.9173
+epoch [100/200] (0m 1s)  train_loss : 0.3910, train_iou: 0.6236 - val_loss 0.3905 - val_iou 0.6197 - val_SE 0.7794 - val_PC 0.7519 - val_F1 0.7651 - val_ACC 0.9158
+epoch [101/200] (0m 1s)  train_loss : 0.3865, train_iou: 0.6277 - val_loss 0.3808 - val_iou 0.6297 - val_SE 0.7911 - val_PC 0.7557 - val_F1 0.7728 - val_ACC 0.9181
+=> saved best model at epoch 101 with val_iou: 0.6297
+epoch [102/200] (0m 1s)  train_loss : 0.3925, train_iou: 0.6218 - val_loss 0.3876 - val_iou 0.6222 - val_SE 0.7707 - val_PC 0.7640 - val_F1 0.7670 - val_ACC 0.9176
+epoch [103/200] (0m 0s)  train_loss : 0.3874, train_iou: 0.6276 - val_loss 0.4022 - val_iou 0.6102 - val_SE 0.7659 - val_PC 0.7507 - val_F1 0.7579 - val_ACC 0.9138
+epoch [104/200] (0m 0s)  train_loss : 0.3883, train_iou: 0.6258 - val_loss 0.3820 - val_iou 0.6262 - val_SE 0.7648 - val_PC 0.7762 - val_F1 0.7702 - val_ACC 0.9196
+epoch [105/200] (0m 0s)  train_loss : 0.3784, train_iou: 0.6340 - val_loss 0.3708 - val_iou 0.6360 - val_SE 0.7664 - val_PC 0.7893 - val_F1 0.7775 - val_ACC 0.9227
+=> saved best model at epoch 105 with val_iou: 0.6360
+epoch [106/200] (0m 1s)  train_loss : 0.4024, train_iou: 0.6151 - val_loss 0.3783 - val_iou 0.6283 - val_SE 0.7658 - val_PC 0.7783 - val_F1 0.7717 - val_ACC 0.9202
+epoch [107/200] (0m 1s)  train_loss : 0.3848, train_iou: 0.6289 - val_loss 0.3757 - val_iou 0.6329 - val_SE 0.7811 - val_PC 0.7698 - val_F1 0.7752 - val_ACC 0.9202
+epoch [108/200] (0m 1s)  train_loss : 0.3931, train_iou: 0.6222 - val_loss 0.3884 - val_iou 0.6218 - val_SE 0.7756 - val_PC 0.7587 - val_F1 0.7668 - val_ACC 0.9169
+epoch [109/200] (0m 1s)  train_loss : 0.3869, train_iou: 0.6276 - val_loss 0.3805 - val_iou 0.6300 - val_SE 0.7925 - val_PC 0.7550 - val_F1 0.7730 - val_ACC 0.9180
+epoch [110/200] (0m 1s)  train_loss : 0.3800, train_iou: 0.6331 - val_loss 0.3737 - val_iou 0.6350 - val_SE 0.8000 - val_PC 0.7554 - val_F1 0.7767 - val_ACC 0.9190
+epoch [111/200] (0m 1s)  train_loss : 0.3861, train_iou: 0.6271 - val_loss 0.3806 - val_iou 0.6293 - val_SE 0.7912 - val_PC 0.7551 - val_F1 0.7724 - val_ACC 0.9179
+epoch [112/200] (0m 1s)  train_loss : 0.3938, train_iou: 0.6217 - val_loss 0.3976 - val_iou 0.6129 - val_SE 0.7660 - val_PC 0.7548 - val_F1 0.7600 - val_ACC 0.9148
+epoch [113/200] (0m 1s)  train_loss : 0.3892, train_iou: 0.6238 - val_loss 0.3913 - val_iou 0.6187 - val_SE 0.7836 - val_PC 0.7467 - val_F1 0.7644 - val_ACC 0.9149
+epoch [114/200] (0m 0s)  train_loss : 0.3839, train_iou: 0.6306 - val_loss 0.3754 - val_iou 0.6305 - val_SE 0.7687 - val_PC 0.7786 - val_F1 0.7734 - val_ACC 0.9207
+epoch [115/200] (0m 1s)  train_loss : 0.3922, train_iou: 0.6230 - val_loss 0.3772 - val_iou 0.6284 - val_SE 0.7615 - val_PC 0.7829 - val_F1 0.7718 - val_ACC 0.9207
+epoch [116/200] (0m 1s)  train_loss : 0.3817, train_iou: 0.6296 - val_loss 0.3945 - val_iou 0.6189 - val_SE 0.8020 - val_PC 0.7310 - val_F1 0.7645 - val_ACC 0.9130
+epoch [117/200] (0m 0s)  train_loss : 0.3838, train_iou: 0.6301 - val_loss 0.3918 - val_iou 0.6168 - val_SE 0.7731 - val_PC 0.7538 - val_F1 0.7630 - val_ACC 0.9154
+epoch [118/200] (0m 1s)  train_loss : 0.3804, train_iou: 0.6326 - val_loss 0.3857 - val_iou 0.6233 - val_SE 0.7835 - val_PC 0.7535 - val_F1 0.7680 - val_ACC 0.9166
+epoch [119/200] (0m 0s)  train_loss : 0.3825, train_iou: 0.6305 - val_loss 0.3739 - val_iou 0.6353 - val_SE 0.8057 - val_PC 0.7508 - val_F1 0.7770 - val_ACC 0.9186
+epoch [120/200] (0m 0s)  train_loss : 0.3842, train_iou: 0.6290 - val_loss 0.3739 - val_iou 0.6320 - val_SE 0.7643 - val_PC 0.7856 - val_F1 0.7745 - val_ACC 0.9216
+epoch [121/200] (0m 0s)  train_loss : 0.3840, train_iou: 0.6298 - val_loss 0.3799 - val_iou 0.6260 - val_SE 0.7627 - val_PC 0.7781 - val_F1 0.7700 - val_ACC 0.9198
+epoch [122/200] (0m 0s)  train_loss : 0.3819, train_iou: 0.6307 - val_loss 0.3776 - val_iou 0.6293 - val_SE 0.7742 - val_PC 0.7713 - val_F1 0.7724 - val_ACC 0.9197
+epoch [123/200] (0m 1s)  train_loss : 0.3854, train_iou: 0.6276 - val_loss 0.3818 - val_iou 0.6255 - val_SE 0.7795 - val_PC 0.7606 - val_F1 0.7696 - val_ACC 0.9178
+epoch [124/200] (0m 0s)  train_loss : 0.3805, train_iou: 0.6325 - val_loss 0.3847 - val_iou 0.6214 - val_SE 0.7535 - val_PC 0.7805 - val_F1 0.7665 - val_ACC 0.9191
+epoch [125/200] (0m 0s)  train_loss : 0.3774, train_iou: 0.6354 - val_loss 0.3769 - val_iou 0.6314 - val_SE 0.7832 - val_PC 0.7657 - val_F1 0.7741 - val_ACC 0.9195
+epoch [126/200] (0m 1s)  train_loss : 0.3784, train_iou: 0.6347 - val_loss 0.3669 - val_iou 0.6391 - val_SE 0.7801 - val_PC 0.7801 - val_F1 0.7798 - val_ACC 0.9224
+=> saved best model at epoch 126 with val_iou: 0.6391
+epoch [127/200] (0m 1s)  train_loss : 0.3724, train_iou: 0.6400 - val_loss 0.3685 - val_iou 0.6385 - val_SE 0.7876 - val_PC 0.7718 - val_F1 0.7793 - val_ACC 0.9215
+epoch [128/200] (0m 1s)  train_loss : 0.3820, train_iou: 0.6302 - val_loss 0.3729 - val_iou 0.6326 - val_SE 0.7794 - val_PC 0.7710 - val_F1 0.7749 - val_ACC 0.9203
+epoch [129/200] (0m 1s)  train_loss : 0.3802, train_iou: 0.6325 - val_loss 0.3910 - val_iou 0.6170 - val_SE 0.7662 - val_PC 0.7608 - val_F1 0.7631 - val_ACC 0.9162
+epoch [130/200] (0m 1s)  train_loss : 0.3795, train_iou: 0.6330 - val_loss 0.3933 - val_iou 0.6175 - val_SE 0.7930 - val_PC 0.7370 - val_F1 0.7635 - val_ACC 0.9135
+epoch [131/200] (0m 1s)  train_loss : 0.3801, train_iou: 0.6324 - val_loss 0.3870 - val_iou 0.6229 - val_SE 0.7861 - val_PC 0.7506 - val_F1 0.7676 - val_ACC 0.9162
+epoch [132/200] (0m 1s)  train_loss : 0.3756, train_iou: 0.6362 - val_loss 0.3785 - val_iou 0.6274 - val_SE 0.7618 - val_PC 0.7810 - val_F1 0.7711 - val_ACC 0.9203
+epoch [133/200] (0m 0s)  train_loss : 0.3794, train_iou: 0.6328 - val_loss 0.3710 - val_iou 0.6346 - val_SE 0.7729 - val_PC 0.7806 - val_F1 0.7765 - val_ACC 0.9216
+epoch [134/200] (0m 0s)  train_loss : 0.3727, train_iou: 0.6385 - val_loss 0.3634 - val_iou 0.6428 - val_SE 0.7989 - val_PC 0.7673 - val_F1 0.7826 - val_ACC 0.9218
+=> saved best model at epoch 134 with val_iou: 0.6428
+epoch [135/200] (0m 1s)  train_loss : 0.3735, train_iou: 0.6386 - val_loss 0.3677 - val_iou 0.6375 - val_SE 0.7876 - val_PC 0.7704 - val_F1 0.7786 - val_ACC 0.9211
+epoch [136/200] (0m 1s)  train_loss : 0.3787, train_iou: 0.6343 - val_loss 0.3761 - val_iou 0.6297 - val_SE 0.7717 - val_PC 0.7744 - val_F1 0.7728 - val_ACC 0.9201
+epoch [137/200] (0m 1s)  train_loss : 0.3740, train_iou: 0.6376 - val_loss 0.3725 - val_iou 0.6327 - val_SE 0.7734 - val_PC 0.7772 - val_F1 0.7750 - val_ACC 0.9209
+epoch [138/200] (0m 0s)  train_loss : 0.3776, train_iou: 0.6346 - val_loss 0.3792 - val_iou 0.6272 - val_SE 0.7780 - val_PC 0.7643 - val_F1 0.7709 - val_ACC 0.9185
+epoch [139/200] (0m 0s)  train_loss : 0.3720, train_iou: 0.6396 - val_loss 0.3833 - val_iou 0.6260 - val_SE 0.8050 - val_PC 0.7383 - val_F1 0.7699 - val_ACC 0.9153
+epoch [140/200] (0m 1s)  train_loss : 0.3727, train_iou: 0.6388 - val_loss 0.3801 - val_iou 0.6262 - val_SE 0.7683 - val_PC 0.7724 - val_F1 0.7701 - val_ACC 0.9192
+epoch [141/200] (0m 1s)  train_loss : 0.3697, train_iou: 0.6415 - val_loss 0.3716 - val_iou 0.6339 - val_SE 0.7706 - val_PC 0.7819 - val_F1 0.7759 - val_ACC 0.9216
+epoch [142/200] (0m 0s)  train_loss : 0.3796, train_iou: 0.6324 - val_loss 0.3726 - val_iou 0.6320 - val_SE 0.7581 - val_PC 0.7922 - val_F1 0.7745 - val_ACC 0.9223
+epoch [143/200] (0m 1s)  train_loss : 0.3781, train_iou: 0.6339 - val_loss 0.3943 - val_iou 0.6172 - val_SE 0.7982 - val_PC 0.7320 - val_F1 0.7632 - val_ACC 0.9128
+epoch [144/200] (0m 1s)  train_loss : 0.3727, train_iou: 0.6389 - val_loss 0.3894 - val_iou 0.6204 - val_SE 0.8043 - val_PC 0.7312 - val_F1 0.7657 - val_ACC 0.9133
+epoch [145/200] (0m 1s)  train_loss : 0.3699, train_iou: 0.6411 - val_loss 0.3762 - val_iou 0.6324 - val_SE 0.7977 - val_PC 0.7536 - val_F1 0.7747 - val_ACC 0.9183
+epoch [146/200] (0m 1s)  train_loss : 0.3726, train_iou: 0.6391 - val_loss 0.3972 - val_iou 0.6158 - val_SE 0.7991 - val_PC 0.7293 - val_F1 0.7622 - val_ACC 0.9122
+epoch [147/200] (0m 0s)  train_loss : 0.3721, train_iou: 0.6396 - val_loss 0.3915 - val_iou 0.6182 - val_SE 0.7795 - val_PC 0.7498 - val_F1 0.7641 - val_ACC 0.9152
+epoch [148/200] (0m 0s)  train_loss : 0.3687, train_iou: 0.6423 - val_loss 0.3822 - val_iou 0.6251 - val_SE 0.7818 - val_PC 0.7576 - val_F1 0.7693 - val_ACC 0.9174
+epoch [149/200] (0m 1s)  train_loss : 0.3641, train_iou: 0.6469 - val_loss 0.3700 - val_iou 0.6360 - val_SE 0.7860 - val_PC 0.7696 - val_F1 0.7775 - val_ACC 0.9208
+epoch [150/200] (0m 0s)  train_loss : 0.3786, train_iou: 0.6329 - val_loss 0.3791 - val_iou 0.6280 - val_SE 0.7711 - val_PC 0.7725 - val_F1 0.7715 - val_ACC 0.9195
+epoch [151/200] (0m 0s)  train_loss : 0.3687, train_iou: 0.6424 - val_loss 0.3846 - val_iou 0.6238 - val_SE 0.7800 - val_PC 0.7576 - val_F1 0.7683 - val_ACC 0.9172
+epoch [152/200] (0m 0s)  train_loss : 0.3646, train_iou: 0.6468 - val_loss 0.3646 - val_iou 0.6401 - val_SE 0.7704 - val_PC 0.7915 - val_F1 0.7805 - val_ACC 0.9237
+epoch [153/200] (0m 0s)  train_loss : 0.3811, train_iou: 0.6311 - val_loss 0.3770 - val_iou 0.6292 - val_SE 0.7646 - val_PC 0.7810 - val_F1 0.7724 - val_ACC 0.9206
+epoch [154/200] (0m 1s)  train_loss : 0.3715, train_iou: 0.6394 - val_loss 0.3898 - val_iou 0.6187 - val_SE 0.7785 - val_PC 0.7515 - val_F1 0.7644 - val_ACC 0.9155
+epoch [155/200] (0m 1s)  train_loss : 0.3742, train_iou: 0.6379 - val_loss 0.3797 - val_iou 0.6268 - val_SE 0.7758 - val_PC 0.7661 - val_F1 0.7706 - val_ACC 0.9186
+epoch [156/200] (0m 1s)  train_loss : 0.3719, train_iou: 0.6392 - val_loss 0.3759 - val_iou 0.6321 - val_SE 0.7973 - val_PC 0.7537 - val_F1 0.7745 - val_ACC 0.9183
+epoch [157/200] (0m 1s)  train_loss : 0.3649, train_iou: 0.6452 - val_loss 0.3778 - val_iou 0.6304 - val_SE 0.7948 - val_PC 0.7535 - val_F1 0.7733 - val_ACC 0.9179
+epoch [158/200] (0m 1s)  train_loss : 0.3708, train_iou: 0.6398 - val_loss 0.3835 - val_iou 0.6258 - val_SE 0.7802 - val_PC 0.7603 - val_F1 0.7698 - val_ACC 0.9178
+epoch [159/200] (0m 0s)  train_loss : 0.3648, train_iou: 0.6459 - val_loss 0.3828 - val_iou 0.6243 - val_SE 0.7565 - val_PC 0.7820 - val_F1 0.7687 - val_ACC 0.9198
+epoch [160/200] (0m 0s)  train_loss : 0.3613, train_iou: 0.6484 - val_loss 0.3693 - val_iou 0.6368 - val_SE 0.7678 - val_PC 0.7893 - val_F1 0.7781 - val_ACC 0.9229
+epoch [161/200] (0m 0s)  train_loss : 0.3639, train_iou: 0.6464 - val_loss 0.3632 - val_iou 0.6416 - val_SE 0.7821 - val_PC 0.7818 - val_F1 0.7817 - val_ACC 0.9231
+epoch [162/200] (0m 0s)  train_loss : 0.3666, train_iou: 0.6434 - val_loss 0.3691 - val_iou 0.6372 - val_SE 0.7903 - val_PC 0.7674 - val_F1 0.7783 - val_ACC 0.9207
+epoch [163/200] (0m 1s)  train_loss : 0.3689, train_iou: 0.6417 - val_loss 0.3908 - val_iou 0.6199 - val_SE 0.8010 - val_PC 0.7334 - val_F1 0.7653 - val_ACC 0.9135
+epoch [164/200] (0m 0s)  train_loss : 0.3676, train_iou: 0.6430 - val_loss 0.3897 - val_iou 0.6197 - val_SE 0.7785 - val_PC 0.7529 - val_F1 0.7652 - val_ACC 0.9159
+epoch [165/200] (0m 1s)  train_loss : 0.3629, train_iou: 0.6467 - val_loss 0.3714 - val_iou 0.6340 - val_SE 0.7801 - val_PC 0.7724 - val_F1 0.7760 - val_ACC 0.9207
+epoch [166/200] (0m 0s)  train_loss : 0.3595, train_iou: 0.6505 - val_loss 0.3699 - val_iou 0.6365 - val_SE 0.7898 - val_PC 0.7670 - val_F1 0.7779 - val_ACC 0.9206
+epoch [167/200] (0m 1s)  train_loss : 0.3580, train_iou: 0.6512 - val_loss 0.3717 - val_iou 0.6322 - val_SE 0.7585 - val_PC 0.7921 - val_F1 0.7747 - val_ACC 0.9223
+epoch [168/200] (0m 0s)  train_loss : 0.3586, train_iou: 0.6506 - val_loss 0.3665 - val_iou 0.6378 - val_SE 0.7643 - val_PC 0.7945 - val_F1 0.7788 - val_ACC 0.9236
+epoch [169/200] (0m 1s)  train_loss : 0.3675, train_iou: 0.6433 - val_loss 0.3803 - val_iou 0.6272 - val_SE 0.7846 - val_PC 0.7582 - val_F1 0.7709 - val_ACC 0.9179
+epoch [170/200] (0m 0s)  train_loss : 0.3616, train_iou: 0.6479 - val_loss 0.3738 - val_iou 0.6327 - val_SE 0.7847 - val_PC 0.7663 - val_F1 0.7751 - val_ACC 0.9198
+epoch [171/200] (0m 1s)  train_loss : 0.3607, train_iou: 0.6486 - val_loss 0.3765 - val_iou 0.6309 - val_SE 0.7869 - val_PC 0.7615 - val_F1 0.7737 - val_ACC 0.9189
+epoch [172/200] (0m 0s)  train_loss : 0.3572, train_iou: 0.6512 - val_loss 0.3703 - val_iou 0.6357 - val_SE 0.7778 - val_PC 0.7773 - val_F1 0.7773 - val_ACC 0.9215
+epoch [173/200] (0m 0s)  train_loss : 0.3495, train_iou: 0.6590 - val_loss 0.3617 - val_iou 0.6429 - val_SE 0.7854 - val_PC 0.7805 - val_F1 0.7826 - val_ACC 0.9232
+=> saved best model at epoch 173 with val_iou: 0.6429
+epoch [174/200] (0m 1s)  train_loss : 0.3589, train_iou: 0.6504 - val_loss 0.3760 - val_iou 0.6312 - val_SE 0.7792 - val_PC 0.7693 - val_F1 0.7739 - val_ACC 0.9198
+epoch [175/200] (0m 1s)  train_loss : 0.3581, train_iou: 0.6509 - val_loss 0.3806 - val_iou 0.6267 - val_SE 0.7805 - val_PC 0.7613 - val_F1 0.7705 - val_ACC 0.9181
+epoch [176/200] (0m 0s)  train_loss : 0.3488, train_iou: 0.6597 - val_loss 0.3638 - val_iou 0.6413 - val_SE 0.7826 - val_PC 0.7809 - val_F1 0.7815 - val_ACC 0.9229
+epoch [177/200] (0m 0s)  train_loss : 0.3618, train_iou: 0.6485 - val_loss 0.3633 - val_iou 0.6425 - val_SE 0.7894 - val_PC 0.7759 - val_F1 0.7824 - val_ACC 0.9226
+epoch [178/200] (0m 1s)  train_loss : 0.3614, train_iou: 0.6485 - val_loss 0.3766 - val_iou 0.6312 - val_SE 0.7899 - val_PC 0.7593 - val_F1 0.7739 - val_ACC 0.9187
+epoch [179/200] (0m 0s)  train_loss : 0.3567, train_iou: 0.6525 - val_loss 0.3738 - val_iou 0.6327 - val_SE 0.7793 - val_PC 0.7715 - val_F1 0.7750 - val_ACC 0.9203
+epoch [180/200] (0m 0s)  train_loss : 0.3549, train_iou: 0.6538 - val_loss 0.3732 - val_iou 0.6327 - val_SE 0.7767 - val_PC 0.7738 - val_F1 0.7750 - val_ACC 0.9206
+epoch [181/200] (0m 1s)  train_loss : 0.3539, train_iou: 0.6548 - val_loss 0.3725 - val_iou 0.6342 - val_SE 0.7913 - val_PC 0.7621 - val_F1 0.7761 - val_ACC 0.9196
+epoch [182/200] (0m 1s)  train_loss : 0.3561, train_iou: 0.6529 - val_loss 0.3652 - val_iou 0.6400 - val_SE 0.7793 - val_PC 0.7822 - val_F1 0.7805 - val_ACC 0.9228
+epoch [183/200] (0m 0s)  train_loss : 0.3475, train_iou: 0.6610 - val_loss 0.3692 - val_iou 0.6365 - val_SE 0.7758 - val_PC 0.7804 - val_F1 0.7778 - val_ACC 0.9220
+epoch [184/200] (0m 1s)  train_loss : 0.3578, train_iou: 0.6514 - val_loss 0.3753 - val_iou 0.6304 - val_SE 0.7721 - val_PC 0.7751 - val_F1 0.7733 - val_ACC 0.9203
+epoch [185/200] (0m 0s)  train_loss : 0.3470, train_iou: 0.6611 - val_loss 0.3698 - val_iou 0.6350 - val_SE 0.7699 - val_PC 0.7843 - val_F1 0.7767 - val_ACC 0.9221
+epoch [186/200] (0m 0s)  train_loss : 0.3443, train_iou: 0.6639 - val_loss 0.3687 - val_iou 0.6372 - val_SE 0.7857 - val_PC 0.7718 - val_F1 0.7783 - val_ACC 0.9212
+epoch [187/200] (0m 1s)  train_loss : 0.3551, train_iou: 0.6544 - val_loss 0.3757 - val_iou 0.6318 - val_SE 0.7874 - val_PC 0.7625 - val_F1 0.7743 - val_ACC 0.9192
+epoch [188/200] (0m 1s)  train_loss : 0.3425, train_iou: 0.6649 - val_loss 0.3730 - val_iou 0.6337 - val_SE 0.7876 - val_PC 0.7649 - val_F1 0.7757 - val_ACC 0.9198
+epoch [189/200] (0m 0s)  train_loss : 0.3448, train_iou: 0.6625 - val_loss 0.3685 - val_iou 0.6372 - val_SE 0.7902 - val_PC 0.7676 - val_F1 0.7784 - val_ACC 0.9208
+epoch [190/200] (0m 0s)  train_loss : 0.3489, train_iou: 0.6594 - val_loss 0.3694 - val_iou 0.6365 - val_SE 0.7883 - val_PC 0.7684 - val_F1 0.7779 - val_ACC 0.9207
+epoch [191/200] (0m 1s)  train_loss : 0.3469, train_iou: 0.6616 - val_loss 0.3820 - val_iou 0.6254 - val_SE 0.7794 - val_PC 0.7606 - val_F1 0.7695 - val_ACC 0.9178
+epoch [192/200] (0m 0s)  train_loss : 0.3460, train_iou: 0.6619 - val_loss 0.3786 - val_iou 0.6279 - val_SE 0.7732 - val_PC 0.7703 - val_F1 0.7714 - val_ACC 0.9193
+epoch [193/200] (0m 0s)  train_loss : 0.3423, train_iou: 0.6654 - val_loss 0.3645 - val_iou 0.6397 - val_SE 0.7801 - val_PC 0.7810 - val_F1 0.7802 - val_ACC 0.9226
+epoch [194/200] (0m 1s)  train_loss : 0.3438, train_iou: 0.6648 - val_loss 0.3608 - val_iou 0.6432 - val_SE 0.7849 - val_PC 0.7815 - val_F1 0.7829 - val_ACC 0.9233
+=> saved best model at epoch 194 with val_iou: 0.6432
+epoch [195/200] (0m 1s)  train_loss : 0.3524, train_iou: 0.6571 - val_loss 0.3613 - val_iou 0.6428 - val_SE 0.7832 - val_PC 0.7826 - val_F1 0.7826 - val_ACC 0.9234
+epoch [196/200] (0m 1s)  train_loss : 0.3345, train_iou: 0.6720 - val_loss 0.3656 - val_iou 0.6391 - val_SE 0.7796 - val_PC 0.7807 - val_F1 0.7798 - val_ACC 0.9225
+epoch [197/200] (0m 1s)  train_loss : 0.3378, train_iou: 0.6694 - val_loss 0.3697 - val_iou 0.6358 - val_SE 0.7791 - val_PC 0.7763 - val_F1 0.7774 - val_ACC 0.9214
+epoch [198/200] (0m 1s)  train_loss : 0.3460, train_iou: 0.6610 - val_loss 0.3707 - val_iou 0.6354 - val_SE 0.7808 - val_PC 0.7739 - val_F1 0.7771 - val_ACC 0.9211
+epoch [199/200] (0m 1s)  train_loss : 0.3440, train_iou: 0.6636 - val_loss 0.3689 - val_iou 0.6368 - val_SE 0.7825 - val_PC 0.7744 - val_F1 0.7781 - val_ACC 0.9214
+==================================================
+🎉 训练完成！
+⏱️  总训练时间: 0h 3m 23s
+📈 最佳验证IoU: 0.6432
+💾 模型权重保存在: checkpoint/HRF(256p)/reducedunet/best_model.pth
+==================================================

@@ -1,0 +1,203 @@
+# CVC-ClinicDB/CVC-ColonDB(256p)/ddti/dsb18/HRF(256p)
+
+experiments:
+   #CVC-ColonDB(256p)
+
+
+#
+#   - model: AblationNet3_OnlyESRA
+#     batch_size: 12
+#     base_lr: 0.0015
+#     epochs: 200
+#     optimizer:
+#       type: AdamW
+#       weight_decay: 0.0003
+#     base_dir: ./data/CVC-ColonDB(256p)
+#
+#   - model: AblationNet4_NoESRA
+#     batch_size: 12
+#     base_lr: 0.0015
+#     epochs: 200
+#     optimizer:
+#       type: AdamW
+#       weight_decay: 0.0003
+#     base_dir: ./data/CVC-ColonDB(256p)
+
+
+
+   - model: ReducedUNet
+     batch_size: 2
+     base_lr: 0.0015
+     epochs: 200
+     optimizer:
+       type: AdamW
+       weight_decay: 0.0003
+     base_dir: ./data/CVC-ColonDB(256p)
+
+   - model: ReducedUNet
+     batch_size: 4
+     base_lr: 0.0015
+     epochs: 200
+     optimizer:
+       type: AdamW
+       weight_decay: 0.0003
+     base_dir: ./data/CVC-ColonDB(256p)
+
+   - model: ReducedUNet
+     batch_size: 8
+     base_lr: 0.0015
+     epochs: 200
+     optimizer:
+       type: AdamW
+       weight_decay: 0.0003
+     base_dir: ./data/CVC-ColonDB(256p)
+
+
+  #ddti
+
+
+#   - model: AblationNet3_OnlyESRA
+#     batch_size: 12
+#     base_lr: 0.0015
+#     epochs: 200
+#     optimizer:
+#       type: AdamW
+#       weight_decay: 0.0003
+#     base_dir: ./data/ddti
+#
+#   - model: AblationNet4_NoESRA
+#     batch_size: 12
+#     base_lr: 0.0015
+#     epochs: 200
+#     optimizer:
+#       type: AdamW
+#       weight_decay: 0.0003
+#     base_dir: ./data/ddti
+
+   - model: ReducedUNet
+     batch_size: 2
+     base_lr: 0.0015
+     epochs: 200
+     optimizer:
+       type: AdamW
+       weight_decay: 0.0003
+     base_dir: ./data/ddti
+
+   - model: ReducedUNet
+     batch_size: 4
+     base_lr: 0.0015
+     epochs: 200
+     optimizer:
+       type: AdamW
+       weight_decay: 0.0003
+     base_dir: ./data/ddti
+
+   - model: ReducedUNet
+     batch_size: 8
+     base_lr: 0.0015
+     epochs: 200
+     optimizer:
+       type: AdamW
+       weight_decay: 0.0003
+     base_dir: ./data/ddti
+
+
+
+    #dsb18
+
+
+#   - model: AblationNet3_OnlyESRA
+#     batch_size: 12
+#     base_lr: 0.0015
+#     epochs: 200
+#     optimizer:
+#       type: AdamW
+#       weight_decay: 0.0003
+#     base_dir: ./data/dsb18
+#
+#   - model: AblationNet4_NoESRA
+#     batch_size: 12
+#     base_lr: 0.0015
+#     epochs: 200
+#     optimizer:
+#       type: AdamW
+#       weight_decay: 0.0003
+#     base_dir: ./data/dsb18
+
+   - model: ReducedUNet
+     batch_size: 2
+     base_lr: 0.0015
+     epochs: 200
+     optimizer:
+       type: AdamW
+       weight_decay: 0.0003
+     base_dir: ./data/dsb18
+
+
+   - model: ReducedUNet
+     batch_size: 4
+     base_lr: 0.0015
+     epochs: 200
+     optimizer:
+       type: AdamW
+       weight_decay: 0.0003
+     base_dir: ./data/dsb18
+
+   - model: ReducedUNet
+     batch_size: 8
+     base_lr: 0.0015
+     epochs: 200
+     optimizer:
+       type: AdamW
+       weight_decay: 0.0003
+     base_dir: ./data/dsb18
+
+
+
+  #HRF(256p)
+
+#
+#   - model: AblationNet3_OnlyESRA
+#     batch_size: 12
+#     base_lr: 0.0015
+#     epochs: 200
+#     optimizer:
+#       type: AdamW
+#       weight_decay: 0.0003
+#     base_dir: ./data/HRF(256p)
+#
+#   - model: AblationNet4_NoESRA
+#     batch_size: 12
+#     base_lr: 0.0015
+#     epochs: 200
+#     optimizer:
+#       type: AdamW
+#       weight_decay: 0.0003
+#     base_dir: ./data/HRF(256p)
+
+   - model: ReducedUNet
+     batch_size: 2
+     base_lr: 0.0015
+     epochs: 200
+     optimizer:
+       type: AdamW
+       weight_decay: 0.0003
+     base_dir: ./data/HRF(256p)
+
+   - model: ReducedUNet
+     batch_size: 4
+     base_lr: 0.0015
+     epochs: 200
+     optimizer:
+       type: AdamW
+       weight_decay: 0.0003
+     base_dir: ./data/HRF(256p)
+
+   - model: ReducedUNet
+     batch_size: 8
+     base_lr: 0.0015
+     epochs: 200
+     optimizer:
+       type: AdamW
+       weight_decay: 0.0003
+     base_dir: ./data/HRF(256p)

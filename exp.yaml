@@ -1,0 +1,30 @@
+
+experiments:
+
+  - model: UNet
+    batch_size: 12
+    base_lr: 0.005
+    epochs: 200
+    optimizer:
+      type: AdamW
+      weight_decay: 0.0001
+    base_dir: ./data/HRF(256p)
+
+
+#  - model: PRANet
+#    batch_size: 6
+#    base_lr: 0.0015
+#    epochs: 200
+#    optimizer:
+#      type: AdamW
+#      weight_decay: 0.0003
+#    base_dir: ./data/ddti
+#
+#  - model: CMUNeXt
+#    batch_size: 8
+#    base_lr: 0.0015
+#    epochs: 200
+#    optimizer:
+#      type: AdamW
+#      weight_decay: 0.0003
+#    base_dir: ./data/CVC-ColonDB(256p)
